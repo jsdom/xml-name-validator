@@ -21,6 +21,7 @@ export default [
   {
     rules: {
       "no-misleading-character-class": "off",
+      "require-unicode-regexp": ["error", { requireFlag: "v" }],
     },
   },
 ];
